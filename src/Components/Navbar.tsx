@@ -18,6 +18,10 @@ const Navbar = () => {
       href: "/about-me"
     },
     {
+      name: "Suber Shell",
+      href: "/shell"
+    },
+    {
       name: "Riskless Investment Advisor",
       href: "/riskless"
     },

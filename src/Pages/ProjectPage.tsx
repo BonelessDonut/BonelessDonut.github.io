@@ -5,6 +5,7 @@ import BrainStu from '../Components/BrainStu/BrainStu';
 import Riskless from '../Components/Riskless/Riskless';
 import AboutMe from './AboutMe';
 import ContactInfo from '../Components/ContactInfo';
+import SuberShell from '../Components/SuberShell/SuberShell';
 
 type PageDirectory = Record<string, ReactElement>;
 
@@ -13,13 +14,14 @@ const projectPages: PageDirectory = Object.freeze({
     "brainstu" : (<BrainStu></BrainStu>),
     "riskless" : (<Riskless></Riskless>),
     "about-me" : (<AboutMe></AboutMe>),
-})
+    "shell" : (<SuberShell></SuberShell>),
+});
 
 interface ProjectInfo {
     title: string,
     repoAddress?: string,
     id : string,
-}
+};
 const ProjectPage = ( {pageInfo = {title: "Project", repoAddress: "/", id : ""}} ) => {
     const myPageInfo: ProjectInfo = pageInfo;
     return (
@@ -38,7 +40,7 @@ const ProjectPage = ( {pageInfo = {title: "Project", repoAddress: "/", id : ""}}
         </div>
         {<ContactInfo/>}
         </div>
-    )
-}
+    );
+};
 
-export default ProjectPage
+export default ProjectPage;

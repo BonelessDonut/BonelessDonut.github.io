@@ -6,46 +6,58 @@ import ProjectPage from './Pages/ProjectPage';
 
 function Router() {
   const router = createBrowserRouter(createRoutesFromElements(
-      <Route path="/" element={<MainLayout></MainLayout>}>
-        <Route index element={<Homepage></Homepage>}></Route>
+      <Route path="/" element={<MainLayout/>}>
+        <Route index element={<Homepage/>}/>
         <Route path="/everrootForest" element={
           <ProjectPage pageInfo={
-            {title: "Everroot Forest",
-            repoAddress: "https://github.com/BonelessDonut/Everroot-Forest-Project",
-            id : "everrootForest",
+            {
+              title: "Everroot Forest",
+              repoAddress: "https://github.com/BonelessDonut/Everroot-Forest-Project",
+              id : "everrootForest",
             }
-        }></ProjectPage>
-          }></Route>
+          }/>
+        }/>
         <Route path="/brainstu" element={
           <ProjectPage pageInfo={
-            {title: "Brain Stu Citation Generator",
+            {
+              title: "Brain Stu Citation Generator",
               repoAddress: "",
               id : "brainstu",
               }
-        }></ProjectPage>
-          }></Route>
+          }/>
+        }/>
         <Route path="/riskless" element={
           <ProjectPage pageInfo={
-            {title: "Riskless Investment Advisor", 
+            {
+              title: "Riskless Investment Advisor", 
               repoAddress: "",
               id : "riskless",
             }
-        }></ProjectPage>
-          }></Route>
-          <Route path="/about-me" element={
-            <ProjectPage pageInfo={
-              {
-                title: "About Me",
-                repoAddress: "",
-                id: "about-me"
-              }
-            }></ProjectPage>
-          }></Route>
+          }/>
+        }/>
+        <Route path="/about-me" element={
+          <ProjectPage pageInfo={
+            {
+              title: "About Me",
+              repoAddress: "",
+              id: "about-me"
+            }
+          }/>
+        }/>
+        <Route path="/shell" element={
+          <ProjectPage pageInfo={
+            {
+              title: "Suber Shell",
+              repoAddress: "https://github.com/BonelessDonut/Suber-Linux-Shell",
+              id: "shell"
+            }
+          }/>
+        }/>
       </Route>
   ));
 
     return (
-        <RouterProvider router={router}></RouterProvider>
+        <RouterProvider router={router}/>
   )
 }
 

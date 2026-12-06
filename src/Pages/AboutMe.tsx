@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 
 const AboutMe = () => {
   return (
@@ -23,7 +23,7 @@ const AboutMe = () => {
             </p>
           </div>
     </div>
-  )
-}
+  );
+};
 
 export default AboutMe;

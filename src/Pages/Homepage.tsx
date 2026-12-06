@@ -5,12 +5,14 @@ import ContactInfo from '../Components/ContactInfo';
 import RisklessPreview from '../Components/Riskless/RisklessPreview';
 import EverrootForestPreview from '../Components/EverrootForest/EverrootForestPreview';
 import BrainStuPreview from '../Components/BrainStu/BrainStuPreview';
+import SuberShellPreview from '../Components/SuberShell/SuberShellPreview';
 
 const Homepage = () => {
   const projectList = [
     {name: 'Riskless', component: RisklessPreview},
     {name: 'BrainStu', component: BrainStuPreview},
     {name: 'EverrootForest', component: EverrootForestPreview},
+    {name: "SuberShell", component: SuberShellPreview}
   ];
     
   
@@ -35,28 +37,26 @@ const Homepage = () => {
           `}>
             <p className="lg:max-w-[80%] xl:text-xl md:max-w-[90%] xs:max-w-[90%] xs:text-sm md:text-lg text-justify"> 
               <span className="font-medium text-xl">Hello! </span>
-            My name is Eddie. I'm an undergraduate student at Drexel University studying Computer Science. 
-            I love being challenged and excel when with other innovative people.
-            I aspire to find ways to weave creativity into designing programs and coding.
-            <br></br>
-            <br></br>
-            I am interested in software development, game development, and collaborative problem solving,
-            but I am passionate about learning and would love to explore other areas as well.
-            <br></br>
-            <br></br>
-            To me, coding is a tool with many purposes. It can create efficiency through automation, tell stories, and do many other things.
-            <br></br>
-            <br></br>
-            The human element is the most important to me and people should always be kept centered when developing technology.
+              My name is Eddie. I'm an undergraduate student at Drexel University studying Computer Science. 
+              I love being challenged and excel when with other innovative people.
+              I aspire to find ways to weave creativity into designing programs and coding.
+              <br/>
+              <br/>
+              I am interested in software development, game development, and collaborative problem solving,
+              but I am passionate about learning and would love to explore other areas as well.
+              <br/>
+              <br/>
+              To me, coding is a tool with many purposes. It can create efficiency through automation, tell stories, and do many other things.
+              <br/>
+              <br/>
+              The human element is the most important to me and people should always be kept centered when developing technology.
             </p>
             <img 
-            id="bio-picture" 
-            alt="Eddie Suber"
-            src={bioPic}
-            className="xl:max-h-[60%] xs:max-w-[45%] md:max-w-[30%] rounded-full border-opacity-20 border-black border-8"
-            >
-              
-            </img>
+              id="bio-picture" 
+              alt="Eddie Suber"
+              src={bioPic}
+              className="xl:max-h-[60%] xs:max-w-[45%] md:max-w-[30%] rounded-full border-opacity-20 border-black border-8"
+            />
           </div>
         </div>
         <section className=" bg-gray-700 rounded-md border-gray-400 border-2">
@@ -68,7 +68,7 @@ const Homepage = () => {
               {projectList.map((item) => {
                 return <li key={item.name} className='projects-item'>
                   {React.createElement(item.component)}
-                </li>
+                </li>;
               })}
             </ul>
           </div>
@@ -76,7 +76,7 @@ const Homepage = () => {
         {<ContactInfo/>}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Homepage
+export default Homepage;
